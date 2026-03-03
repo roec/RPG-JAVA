@@ -1,0 +1,5 @@
+A          R CARDR
+A            CUSTID        10A
+A            CARDNO        16A
+A            STATUS         1A
+A            LIMIT         9P 2

@@ -1,0 +1,4 @@
+status_map:
+  A: ACTIVE
+  B: BLOCKED
+  C: CLOSED
